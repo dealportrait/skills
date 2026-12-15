@@ -22,9 +22,13 @@
     "skills-sh",
     "mcp"
   ],
-  "interface": {
-    "displayName": "DealPortrait Sales Skills",
-    "shortDescription": "B2B sales proposals, agency retainers, audit offers, and SaaS ROI cases",
-    "composerIcon": "./assets/dealportrait-icon.svg"
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "DealPortrait Sales Skills",
+        "shortDescription": "B2B sales proposals, agency retainers, audit offers, and SaaS ROI cases",
+        "composerIcon": "./assets/dealportrait-icon.svg"
+      }
+    }
   }
 }

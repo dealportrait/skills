@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Open Agent Skills for B2B sales proposals, agency retainer pitches, audit-to-offer decks, and SaaS ROI business cases. Works standalone or publishes live interactive Buyer Rooms via DealPortrait MCP.",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "homepage": "https://dealportrait.com/docs/agent-skills/"
   },
   "plugins": [
@@ -14,7 +14,7 @@
       "name": "dealportrait-sales-skills",
       "source": "./",
       "description": "Four vertical B2B sales proposal skills (b2b-sales-proposal, agency-retainer-pitch, audit-to-offer, saas-roi-business-case) with progressive-disclosure commercial playbooks and optional DealPortrait MCP publishing.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "DealPortrait (AreYouMan s.r.o.)",
         "email": "hello@dealportrait.com"

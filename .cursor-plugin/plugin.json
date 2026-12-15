@@ -1,7 +1,7 @@
 {
   "name": "dealportrait-skills",
   "displayName": "DealPortrait Sales Skills",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Four MIT-licensed Agent Skills for B2B sales proposals, agency retainer pitches, audit-to-offer conversions, and CFO-ready SaaS ROI business cases. Works standalone or with DealPortrait MCP.",
   "author": {
     "name": "DealPortrait (AreYouMan s.r.o.)",

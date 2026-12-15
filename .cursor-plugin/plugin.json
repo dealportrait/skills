@@ -1,0 +1,29 @@
+{
+  "name": "dealportrait-skills",
+  "displayName": "DealPortrait Sales Skills",
+  "version": "1.0.0",
+  "description": "Four MIT-licensed Agent Skills for B2B sales proposals, agency retainer pitches, audit-to-offer conversions, and CFO-ready SaaS ROI business cases. Works standalone or with DealPortrait MCP.",
+  "author": {
+    "name": "DealPortrait (AreYouMan s.r.o.)",
+    "email": "hello@dealportrait.com",
+    "url": "https://dealportrait.com"
+  },
+  "license": "MIT",
+  "homepage": "https://dealportrait.com/docs/agent-skills/",
+  "repository": "https://github.com/dealportrait/skills",
+  "skills": [
+    "skills/b2b-sales-proposal",
+    "skills/agency-retainer-pitch",
+    "skills/audit-to-offer",
+    "skills/saas-roi-business-case"
+  ],
+  "keywords": [
+    "b2b-sales",
+    "sales-proposals",
+    "agency-retainer",
+    "audit-to-offer",
+    "roi-calculator",
+    "digital-sales-room",
+    "mcp"
+  ]
+}

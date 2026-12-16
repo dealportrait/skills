@@ -91,6 +91,17 @@ On first tool call, your client completes OAuth 2.1 + PKCE sign-in automatically
 
 For full MCP plugin manifests (`.mcp.json`, Cursor `.mdc` rules, slash commands, and `server.json`), see [dealportrait/dealportrait-mcp](https://github.com/dealportrait/dealportrait-mcp).
 
+## Optional: Pair with DealPortrait CLI (Local Shell Agents)
+
+For terminal and local agent runtimes (**OpenClaw**, **Claude Code**, **Codex CLI**, or CI) without configuring MCP JSON, use the official MIT-licensed CLI:
+
+```bash
+npm install -g dealportrait
+dealportrait login
+```
+
+See [dealportrait/cli](https://github.com/dealportrait/cli) and [CLI Documentation](https://dealportrait.com/docs/cli/).
+
 ## Why Skills + MCP Work Better Together
 
 | Layer | What It Provides |
@@ -101,6 +112,8 @@ For full MCP plugin manifests (`.mcp.json`, Cursor `.mdc` rules, slash commands,
 ## Links & Support
 
 - **Agent Skills Documentation:** https://dealportrait.com/docs/agent-skills/
+- **Official CLI (`npm install -g dealportrait`):** https://github.com/dealportrait/cli
+- **CLI Documentation:** https://dealportrait.com/docs/cli/
 - **MCP Server Documentation:** https://dealportrait.com/docs/mcp-server/
 - **MCP & Open Plugin Repository:** https://github.com/dealportrait/dealportrait-mcp
 - **Website:** https://dealportrait.com

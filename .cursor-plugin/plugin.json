@@ -1,8 +1,8 @@
 {
   "name": "dealportrait-skills",
   "displayName": "DealPortrait Sales Skills",
-  "version": "1.2.0",
-  "description": "Five MIT-licensed Agent Skills for B2B sales proposals, agency retainer pitches, audit-to-offer conversions, CFO-ready SaaS ROI business cases, and end-to-end proposal & buyer-signal autopilot. Works standalone or with DealPortrait CLI and MCP.",
+  "version": "1.3.0",
+  "description": "Six MIT-licensed Agent Skills for B2B sales proposals, agency retainer pitches, audit-to-offer conversions, CFO-ready SaaS ROI business cases, 1:1 ABM outbound proposal campaigns, and end-to-end proposal & buyer-signal autopilot. Works standalone or with DealPortrait CLI and MCP.",
   "author": {
     "name": "DealPortrait (AreYouMan s.r.o.)",
     "email": "hello@dealportrait.com",
@@ -16,7 +16,8 @@
     "skills/agency-retainer-pitch",
     "skills/audit-to-offer",
     "skills/saas-roi-business-case",
-    "skills/proposal-autopilot"
+    "skills/proposal-autopilot",
+    "skills/abm-proposal-campaign"
   ],
   "keywords": [
     "b2b-sales",
@@ -27,6 +28,8 @@
     "digital-sales-room",
     "mcp",
     "cli",
-    "openclaw"
+    "openclaw",
+    "abm",
+    "outbound"
   ]
 }

@@ -5,16 +5,16 @@
     "email": "hello@dealportrait.com"
   },
   "metadata": {
-    "description": "Open Agent Skills for B2B sales proposals, agency retainer pitches, audit-to-offer decks, SaaS ROI business cases, and end-to-end proposal & buyer-signal autopilot. Works standalone or publishes live interactive Buyer Rooms via DealPortrait CLI or MCP.",
-    "version": "1.2.0",
+    "description": "Open Agent Skills for B2B sales proposals, agency retainer pitches, audit-to-offer decks, SaaS ROI business cases, 1:1 ABM outbound proposal campaigns, and end-to-end proposal & buyer-signal autopilot. Works standalone or publishes live interactive Buyer Rooms via DealPortrait CLI or MCP.",
+    "version": "1.3.0",
     "homepage": "https://dealportrait.com/docs/agent-skills/"
   },
   "plugins": [
     {
       "name": "dealportrait-sales-skills",
       "source": "./",
-      "description": "Five vertical B2B sales proposal skills (b2b-sales-proposal, agency-retainer-pitch, audit-to-offer, saas-roi-business-case, proposal-autopilot) with progressive-disclosure commercial playbooks and optional DealPortrait CLI or MCP publishing.",
-      "version": "1.2.0",
+      "description": "Six vertical B2B sales proposal skills (b2b-sales-proposal, agency-retainer-pitch, audit-to-offer, saas-roi-business-case, proposal-autopilot, abm-proposal-campaign) with progressive-disclosure commercial playbooks and optional DealPortrait CLI or MCP publishing.",
+      "version": "1.3.0",
       "author": {
         "name": "DealPortrait (AreYouMan s.r.o.)",
         "email": "hello@dealportrait.com"
@@ -31,14 +31,17 @@
         "digital-sales-room",
         "mcp",
         "cli",
-        "openclaw"
+        "openclaw",
+        "abm",
+        "outbound"
       ],
       "skills": [
         "./skills/b2b-sales-proposal",
         "./skills/agency-retainer-pitch",
         "./skills/audit-to-offer",
         "./skills/saas-roi-business-case",
-        "./skills/proposal-autopilot"
+        "./skills/proposal-autopilot",
+        "./skills/abm-proposal-campaign"
       ]
     }
   ]
